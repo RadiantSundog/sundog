@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Sundog">
+ <g transform="translate(23 32)" fill="#fff6df">
+  <path fill-rule="evenodd" d="M0 15 Q0 8 3 -16 C4 -23 10 -25 15 -19 L36 3 Q39 6 39 14 L39 70 Q39 92 57 92 Q75 92 75 70 L75 14 Q75 7 78 3 L99 -19 C104 -24 110 -23 111 -16 Q114 8 114 15 L114 72 C114 108 93 127 57 127 C21 127 0 108 0 72 Z M15 43a6.6 7.6 0 1 0 13.2 0a6.6 7.6 0 1 0 -13.2 0M85.8 43a6.6 7.6 0 1 0 13.2 0a6.6 7.6 0 1 0 -13.2 0"/>
+  <path d="M44 69 Q44 65 49 65 H65 Q71 65 70 70 C69 75 61 82 57 82 C53 82 45 76 44 69Z" fill="#fff6df"/>
+  <g stroke="#ffac22" fill="#ffac22"><path d="M41 13A16 16 0 0 1 73 13Q73 16 70 16H44Q41 16 41 13Z"/><path d="M57 -12v-15M38 -10l-6 -11M76 -10l6 -11" fill="none" stroke-width="8" stroke-linecap="round"/></g>
+ </g>
+</svg>

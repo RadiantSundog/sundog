@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8e9">
+  <meta name="description" content="TonTen is a 3D nonogram game from Sundog. Carve and paint wooden toys by numbers and bring miniature worlds to life. Coming to Steam in 2027.">
+  <title>TonTen — 3D Nonograms by Sundog</title>
+  <link rel="icon" type="image/svg+xml" href="brand/sundog.svg">
+  <link rel="icon" type="image/svg+xml" href="brand/sundog-night.svg" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="page.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="star" viewBox="0 0 32 32">
+        <path fill="currentColor" d="M14.4 2Q16-2 17.6 2C20.8 12.2 21 11.6 30 14.5Q34 16 30 17.5C21 20.4 20.8 19.8 17.6 30Q16 34 14.4 30C11.2 19.8 11 20.4 2 17.5Q-2 16 2 14.5C11 11.6 11.2 12.2 14.4 2Z"/>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="x" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M6 18 18 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <main>
+    <section class="cover" id="tonten" aria-labelledby="title">
+      <header class="masthead wrap">
+        <a href="#tonten" class="signature" aria-label="Sundog home">
+          <img class="day" src="brand/sundog-horizontal.svg" alt="Sundog">
+          <img class="night" src="brand/sundog-horizontal-night.svg" alt="Sundog">
+        </a>
+        <nav aria-label="Main">
+          <a href="#tonten" aria-current="location">TonTen</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#studio">Studio</a>
+        </nav>
+        <button class="light-switch" type="button" aria-label="Moonlight mode" aria-pressed="false" title="Switch to Moonlight">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="sun-icon">
+            <circle cx="12" cy="12" r="4.6" fill="currentColor"/>
+            <path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.2 2.2m11.2 11.2 2.2 2.2M4.2 19.8l2.2-2.2M17.6 6.4l2.2-2.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="moon-icon">
+            <path d="M10 2a10 10 0 1 0 12 12A9.1 9.1 0 0 1 10 2Z" fill="currentColor"/>
+            <use href="#star" x="14" y="2" width="8" height="8"/>
+          </svg>
+        </button>
+      </header>
+
+      <div class="hero wrap">
+        <div class="pitch">
+          <h1 id="title">
+            <img class="title" src="images/tonten.webp" alt="TonTen" width="1328" height="370">
+            <span class="subtitle">
+              <svg aria-hidden="true"><use href="#star"/></svg>
+              3D Nonograms
+              <svg aria-hidden="true"><use href="#star"/></svg>
+            </span>
+          </h1>
+          <p>Follow the numbers to carve and paint wooden toys. Put them together and watch tiny worlds come to life.</p>
+          <button class="watch" type="button" aria-haspopup="dialog">
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path d="M3 3.4Q3 .5 5.75 2L17.6 8.4Q20.2 10 17.6 11.6L5.75 18Q3 19.5 3 16.6Z"/>
+            </svg>
+            Watch trailer
+          </button>
+          <div class="release">
+            <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+              <path d="M.6 12A15.9 15.9 0 1 1 .3 18l6 2.6a4.8 4.8 0 0 0 9.5.9l6.5-4.6a6.1 6.1 0 1 0-7.1-6l-4.5 6.2a5.5 5.5 0 0 0-2.6.7L.3 14.5Z"/>
+              <path fill-rule="evenodd" d="M16.5 10.7a4.8 4.8 0 1 0 9.6 0 4.8 4.8 0 0 0-9.6 0m1.3 0a3.5 3.5 0 1 1 7 0 3.5 3.5 0 0 1-7 0Z"/>
+              <path d="M8 22.2a3.55 3.55 0 1 0 2.5-3.8l2 .9a2 2 0 1 1-1.6 3.7L8 21.8Z"/>
+            </svg>
+            Coming to Steam in 2027
+          </div>
+        </div>
+
+        <figure class="worlds" aria-label="TonTen dioramas" aria-roledescription="carousel">
+          <div class="stage">
+            <div class="sky" aria-hidden="true">
+              <div class="sun"></div>
+              <svg viewBox="0 0 680 580" fill="currentColor">
+                <g class="clouds">
+                  <path d="M-9 174q0-12 22-12c3-29 30-42 51-31 19-43 84-37 90 9 20-10 48-5 51 18 35-2 48 19 23 19H4q-13 0-13-3"/>
+                  <path d="M425 252c1-8 13-13 34-13 4-21 26-31 44-23 13-59 92-58 108 1 28-14 54-3 59 20 28 1 35 17 20 17H433q-8 0-8-2"/>
+                  <rect x="477" y="266" width="119" height="8" rx="4"/>
+                  <rect x="22" y="190" width="102" height="8" rx="4"/>
+                  <rect x="134" y="190" width="18" height="8" rx="4"/>
+                </g>
+                <g class="birds" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M481 107q15-1 22 11 1-15 17-22m13-24q10 1 14 9 3-10 14-13m-11 60q8-2 14 6 0-9 10-13"/>
+                </g>
+                <g class="sparks">
+                  <use href="#star" x="94" y="51" width="36" height="36"/>
+                  <use href="#star" x="68" y="87" width="15" height="15"/>
+                  <use href="#star" x="622" y="291" width="38" height="38"/>
+                  <use href="#star" x="665" y="275" width="17" height="17"/>
+                  <use href="#star" x="17" y="317" width="22" height="22"/>
+                </g>
+                <g class="night">
+                  <use href="#star" x="457" y="135" width="24" height="24"/>
+                  <use href="#star" x="543" y="106" width="16" height="16"/>
+                  <use href="#star" x="569" y="52" width="29" height="29"/>
+                  <circle cx="386" cy="53" r="3"/><circle cx="511" cy="68" r="4"/><circle cx="266" cy="82" r="4"/>
+                  <circle cx="169" cy="24" r="3"/><circle cx="63" cy="251" r="3"/><circle cx="31" cy="283" r="5"/>
+                </g>
+              </svg>
+            </div>
+            <img class="diorama" src="images/railway-day.webp" alt="A little red train winds around a mountain below a hot air balloon." width="1440" height="1230" fetchpriority="high" draggable="false">
+          </div>
+          <figcaption class="controls">
+            <button type="button" class="circle prev" aria-label="Previous diorama"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <div>
+              <span class="scene-name" aria-live="polite" aria-atomic="true">Cloudberry Railway</span>
+              <span class="dots" aria-hidden="true"><i class="selected"></i><i></i><i></i></span>
+            </div>
+            <button type="button" class="circle next" aria-label="Next diorama"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="landscape" aria-hidden="true"></div>
+    </section>
+
+    <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <h2 id="gallery-title"><svg aria-hidden="true"><use href="#star"/></svg>Inside TonTen<svg aria-hidden="true"><use href="#star"/></svg></h2>
+        <div class="shots">
+          <button type="button" data-caption="Turn the block and read the clues to decide which cubes to paint or chip away."><img loading="lazy" src="images/engine.webp" alt="A half-carved engine with orange and blue number clues"></button>
+          <button type="button" data-caption="Put the engine on its tracks and send it around Cloudberry Railway."><img loading="lazy" src="images/bend.webp" alt="The finished engine passing a windmill on Cloudberry Railway"></button>
+          <button type="button" data-caption="Return in Moonlight for a trickier set of clues on a familiar shape."><img loading="lazy" src="images/mooncut.webp" alt="A slice through a Moonlight balloon puzzle"></button>
+          <button type="button" data-caption="This little block of maple hides a visitor for the garden pond."><img loading="lazy" src="images/garden.webp" alt="A partly painted maple puzzle on the workbench"></button>
+          <button type="button" data-caption="Light the beacon and watch the tide roll into Shell Cove."><img loading="lazy" src="images/cove.webp" alt="A wooden lighthouse shining over a crab and turtle at night"></button>
+          <button type="button" data-caption="Press each colour of the railway stamp into your album."><img loading="lazy" src="images/stamp.webp" alt="Cloudberry Railway stamps and a gold coin in the open album"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="studio wrap" id="studio" aria-labelledby="studio-title">
+      <img class="day" src="brand/sundog.svg" alt="">
+      <img class="night" src="brand/sundog-night.svg" alt="">
+      <div>
+        <h2 id="studio-title">Hello, we’re Sundog.</h2>
+        <p>We’re an independent game studio with a soft spot for quiet puzzles and mechanical toys. That’s why, once you’ve solved the little red engine in TonTen, you can wind it up and watch it go.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>© Sundog OÜ</span>
+    <a href="#tonten">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+
+  <dialog id="trailer" aria-label="TonTen gameplay trailer">
+    <button class="circle close" type="button" aria-label="Close trailer" autofocus><svg aria-hidden="true"><use href="#x"/></svg></button>
+    <video controls playsinline preload="none" poster="images/bend.webp" width="1440" height="810" aria-label="TonTen gameplay trailer, with on-screen text and music">
+      <source src="media/tonten.mp4" type="video/mp4">
+      <a href="media/tonten.mp4">Open the TonTen trailer</a>
+    </video>
+    <p class="credit">Music by PeriTune · <a href="https://peritune.com/blog/2023/11/10/catnap/">Catnap</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Excerpts edited and mixed for TonTen</p>
+  </dialog>
+  <dialog id="viewer" aria-label="TonTen screenshots">
+    <button class="circle close" type="button" aria-label="Close screenshot" autofocus><svg aria-hidden="true"><use href="#x"/></svg></button>
+    <img alt="" width="1600" height="900">
+    <div class="controls">
+      <button type="button" class="circle prev" aria-label="Previous screenshot"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <p aria-live="polite"></p>
+      <button type="button" class="circle next" aria-label="Next screenshot"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>

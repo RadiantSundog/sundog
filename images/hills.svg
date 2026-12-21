@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 212" preserveAspectRatio="none">
+  <defs>
+    <g id="fir">
+      <path d="M-2 0H2V-14H16L6-33H12L4-49H9L0-69L-9-49H-4L-12-33H-6L-16-14H-2Z"/>
+    </g>
+    <g id="pine">
+      <path d="M-2 0H2V-12H9Q13-12 11-18L1-65Q0-68-1-65L-11-18Q-13-12-9-12H-2Z"/>
+    </g>
+    <g id="grove">
+      <use href="#fir" transform="translate(0 3) scale(.8)"/>
+      <use href="#pine" transform="translate(21 1) scale(1.25)"/>
+      <use href="#pine" transform="translate(38 3) scale(.67)"/>
+      <use href="#fir" transform="translate(59 8) scale(.93)"/>
+    </g>
+  </defs>
+  <g fill="#c6ded0">
+    <path d="M0 64Q143 26 276 101T539 154Q744 101 903 137T1266 140Q1390 117 1519 56Q1572 27 1600 29V212H0Z"/>
+    <use href="#grove" transform="translate(220 97) scale(.58)"/>
+    <use href="#grove" transform="translate(1422 107) scale(-.66 .66)"/>
+  </g>
+  <g fill="#81b5a4">
+    <path d="M0 33C140 47 222 173 433 146S710 159 808 172Q897 182 1034 143C1194 100 1308 174 1450 115S1552 60 1600 45V212H0Z"/>
+    <use href="#fir" transform="translate(69 60) scale(.5)"/>
+    <use href="#grove" transform="translate(374 155) scale(-.62 .62)"/>
+    <use href="#grove" transform="translate(1140 147) scale(.65)"/>
+    <use href="#grove" transform="translate(1527 90) scale(-.8 .8)"/>
+  </g>
+  <g fill="#3c8580">
+    <path d="M0 108C209 51 438 225 607 187Q869 124 1022 170C1262 231 1372 69 1600 89V212H0Z"/>
+    <use href="#grove" transform="translate(26 112) scale(1.18)"/>
+    <use href="#fir" transform="translate(120 113) scale(.55)"/>
+    <use href="#pine" transform="translate(275 147) scale(.67)"/>
+    <use href="#grove" transform="translate(1344 147) scale(.8)"/>
+    <use href="#fir" transform="translate(1442 106) scale(.87)"/>
+    <use href="#grove" transform="translate(1580 100) scale(-1.06 1.06)"/>
+  </g>
+  <g fill="#104c4e">
+    <path d="M0 86Q106 147 247 162C419 174 555 155 713 181S1037 174 1180 154C1347 122 1493 166 1600 113V212H0Z"/>
+    <use href="#fir" transform="translate(8 102) scale(1.36)"/>
+    <use href="#grove" transform="translate(133 157) scale(1.15)"/>
+    <use href="#pine" transform="translate(215 164) scale(.64)"/>
+    <use href="#fir" transform="translate(246 169) scale(.48)"/>
+    <use href="#fir" transform="translate(536 178) scale(.45)"/>
+    <use href="#pine" transform="translate(549 177) scale(.64)"/>
+    <use href="#fir" transform="translate(1268 157) scale(.72)"/>
+    <use href="#grove" transform="translate(1516 150) scale(-1.3 1.3)"/>
+    <use href="#fir" transform="translate(1588 143) scale(1.65)"/>
+  </g>
+</svg>
