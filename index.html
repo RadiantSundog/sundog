@@ -30,8 +30,14 @@
     <section class="cover" id="tonten" aria-labelledby="title">
       <header class="masthead wrap">
         <a href="#tonten" class="signature" aria-label="Sundog home">
-          <img class="day" src="brand/sundog-horizontal.svg" alt="Sundog">
-          <img class="night" src="brand/sundog-horizontal-night.svg" alt="Sundog">
+          <picture class="day">
+            <source media="(prefers-reduced-motion: no-preference)" srcset="brand/sundog-horizontal.svg">
+            <img src="brand/sundog-horizontal-still.svg" alt="Sundog">
+          </picture>
+          <picture class="night">
+            <source media="(prefers-reduced-motion: no-preference)" srcset="brand/sundog-horizontal-night.svg">
+            <img src="brand/sundog-horizontal-still-night.svg" alt="Sundog">
+          </picture>
         </a>
         <nav aria-label="Main">
           <a href="#tonten" aria-current="location">TonTen</a>
@@ -138,8 +144,14 @@
     </section>
 
     <section class="studio wrap" id="studio" aria-labelledby="studio-title">
-      <img class="day" src="brand/sundog-horizontal.svg" alt="">
-      <img class="night" src="brand/sundog-horizontal-night.svg" alt="">
+      <picture class="day">
+        <source media="(prefers-reduced-motion: no-preference)" srcset="brand/sundog-horizontal.svg">
+        <img src="brand/sundog-horizontal-still.svg" alt="">
+      </picture>
+      <picture class="night">
+        <source media="(prefers-reduced-motion: no-preference)" srcset="brand/sundog-horizontal-night.svg">
+        <img src="brand/sundog-horizontal-still-night.svg" alt="">
+      </picture>
       <div>
         <h2 id="studio-title">Hello, we’re Sundog.</h2>
         <p>We’re an independent game studio with a soft spot for quiet puzzles and mechanical toys. That’s why, once you’ve solved the little red engine in TonTen, you can wind it up and watch it go.</p>

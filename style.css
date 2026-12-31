@@ -52,7 +52,7 @@ body::before {
   z-index: 3;
 }
 
-img, svg { display: block }
+picture, img, svg { display: block }
 img { max-width: 100%; height: auto }
 svg { width: 1.3em; height: 1.3em }
 .symbols { position: absolute; width: 0; height: 0 }
@@ -90,7 +90,7 @@ button {
 }
 
 .signature { margin-right: auto; width: clamp(166px, 14vw, 232px); transition: transform .2s }
-.signature img { width: 100% }
+.signature img, .studio img { width: 100% }
 .signature:hover { transform: rotate(-2deg) }
 nav { display: flex; gap: clamp(26px, 3.2vw, 60px); align-items: center }
 nav a {
@@ -316,7 +316,7 @@ h2 svg { width: .5em; height: .5em }
   gap: clamp(50px, 6vw, 100px);
   padding-block: clamp(86px, 9vw, 165px);
 }
-.studio img { width: clamp(240px, 26vw, 410px) }
+.studio picture { width: clamp(240px, 26vw, 410px); max-width: 100% }
 .studio h2 { justify-content: start; text-align: left }
 .studio p { max-width: 30em; margin-top: 1em; font-size: clamp(18px, 1.42vw, 23px) }
 footer {
