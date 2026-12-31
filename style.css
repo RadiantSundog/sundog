@@ -89,7 +89,7 @@ button {
   padding-block: clamp(24px, 3.8vh, 52px);
 }
 
-.signature { margin-right: auto; width: clamp(158px, 13.1vw, 212px); transition: transform .2s }
+.signature { margin-right: auto; width: clamp(166px, 14vw, 232px); transition: transform .2s }
 .signature img { width: 100% }
 .signature:hover { transform: rotate(-2deg) }
 nav { display: flex; gap: clamp(26px, 3.2vw, 60px); align-items: center }
@@ -316,7 +316,7 @@ h2 svg { width: .5em; height: .5em }
   gap: clamp(50px, 6vw, 100px);
   padding-block: clamp(86px, 9vw, 165px);
 }
-.studio img { width: clamp(150px, 17vw, 280px); transform: rotate(-8deg) }
+.studio img { width: clamp(240px, 26vw, 410px) }
 .studio h2 { justify-content: start; text-align: left }
 .studio p { max-width: 30em; margin-top: 1em; font-size: clamp(18px, 1.42vw, 23px) }
 footer {
@@ -409,7 +409,7 @@ dialog .controls { justify-content: space-between; margin-block: 20px 10px }
 
 @media (max-width: 390px) {
   .masthead, nav { gap: 12px }
-  .signature { width: 100px }
+  .signature { width: clamp(100px, 31vw, 120px) }
   nav a { font-size: 14px }
   .hero { padding-top: 19px; gap: 32px }
   .pitch p { font-size: 16px }
@@ -427,5 +427,6 @@ dialog .controls { justify-content: space-between; margin-block: 20px 10px }
 
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto }
+  .signature:hover { transform: none }
   *, *::before, *::after { transition: none !important }
 }
